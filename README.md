@@ -1,4 +1,6 @@
 💬 Gemini Chatbot Component
+
+
 ⚡ “A sleek, drop-in AI chatbox powered by Next.js and Google Gemini.”
 
 A modern AI-powered chatbot built with Next.js (App Router) and Google Gemini API.
